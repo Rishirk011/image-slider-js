@@ -1,0 +1,36 @@
+.slider{
+    position: relative;
+    width: 400px;
+    overflow: hidden;
+}
+.slides{
+    position: relative;
+    overflow: hidden;
+    display: flex;
+}
+.slides img{
+    width: 400px;
+    display: none;
+}
+img.display{
+    display: block;
+    animation: ani 0.7s ease-in-out;
+}
+.left, .right{
+    position: absolute;
+    top: 50%;
+}
+.left{
+    left: 10px;
+}
+.right{
+    right: 10px;
+}
+@keyframes ani{
+    from{
+        transform: translateX(-250px);
+    }
+    to{
+        transform: translateX(0);
+    }
+}
